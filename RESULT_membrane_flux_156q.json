@@ -1,0 +1,718 @@
+{
+  "anchors": {
+    "boundary": 0.5975,
+    "note": "fixed physical prediction, supplied before run; derivation proprietary"
+  },
+  "steps": 2,
+  "ladder": [
+    21
+  ],
+  "by_length": {
+    "L21": {
+      "physics_on": {
+        "n_held": "19/21",
+        "mean_membrane_flux": 0.5447,
+        "per_cell": [
+          {
+            "cell": 0,
+            "membrane_flux": 0.551,
+            "reliability_score": 0.5967,
+            "held": true
+          },
+          {
+            "cell": 1,
+            "membrane_flux": 0.5398,
+            "reliability_score": 0.6201,
+            "held": true
+          },
+          {
+            "cell": 2,
+            "membrane_flux": 0.5637,
+            "reliability_score": 0.5703,
+            "held": true
+          },
+          {
+            "cell": 3,
+            "membrane_flux": 0.6313,
+            "reliability_score": 0.4294,
+            "held": false
+          },
+          {
+            "cell": 4,
+            "membrane_flux": 0.5063,
+            "reliability_score": 0.6898,
+            "held": true
+          },
+          {
+            "cell": 5,
+            "membrane_flux": 0.4846,
+            "reliability_score": 0.7351,
+            "held": true
+          },
+          {
+            "cell": 6,
+            "membrane_flux": 0.5483,
+            "reliability_score": 0.6023,
+            "held": true
+          },
+          {
+            "cell": 7,
+            "membrane_flux": 0.531,
+            "reliability_score": 0.6385,
+            "held": true
+          },
+          {
+            "cell": 8,
+            "membrane_flux": 0.5154,
+            "reliability_score": 0.671,
+            "held": true
+          },
+          {
+            "cell": 9,
+            "membrane_flux": 0.5371,
+            "reliability_score": 0.6257,
+            "held": true
+          },
+          {
+            "cell": 10,
+            "membrane_flux": 0.6389,
+            "reliability_score": 0.4137,
+            "held": false
+          },
+          {
+            "cell": 11,
+            "membrane_flux": 0.5076,
+            "reliability_score": 0.6873,
+            "held": true
+          },
+          {
+            "cell": 12,
+            "membrane_flux": 0.4873,
+            "reliability_score": 0.7295,
+            "held": true
+          },
+          {
+            "cell": 13,
+            "membrane_flux": 0.5579,
+            "reliability_score": 0.5825,
+            "held": true
+          },
+          {
+            "cell": 14,
+            "membrane_flux": 0.5779,
+            "reliability_score": 0.5408,
+            "held": true
+          },
+          {
+            "cell": 15,
+            "membrane_flux": 0.5371,
+            "reliability_score": 0.6257,
+            "held": true
+          },
+          {
+            "cell": 16,
+            "membrane_flux": 0.5249,
+            "reliability_score": 0.6512,
+            "held": true
+          },
+          {
+            "cell": 17,
+            "membrane_flux": 0.5403,
+            "reliability_score": 0.6191,
+            "held": true
+          },
+          {
+            "cell": 18,
+            "membrane_flux": 0.5483,
+            "reliability_score": 0.6023,
+            "held": true
+          },
+          {
+            "cell": 19,
+            "membrane_flux": 0.5818,
+            "reliability_score": 0.5327,
+            "held": true
+          },
+          {
+            "cell": 20,
+            "membrane_flux": 0.5288,
+            "reliability_score": 0.643,
+            "held": true
+          }
+        ]
+      },
+      "control": {
+        "n_held": "0/21",
+        "mean_membrane_flux": 0.6621,
+        "per_cell": [
+          {
+            "cell": 0,
+            "membrane_flux": 0.6543,
+            "reliability_score": 0.3816,
+            "held": false
+          },
+          {
+            "cell": 1,
+            "membrane_flux": 0.6777,
+            "reliability_score": 0.3328,
+            "held": false
+          },
+          {
+            "cell": 2,
+            "membrane_flux": 0.6758,
+            "reliability_score": 0.3369,
+            "held": false
+          },
+          {
+            "cell": 3,
+            "membrane_flux": 0.6628,
+            "reliability_score": 0.3638,
+            "held": false
+          },
+          {
+            "cell": 4,
+            "membrane_flux": 0.6675,
+            "reliability_score": 0.3542,
+            "held": false
+          },
+          {
+            "cell": 5,
+            "membrane_flux": 0.6646,
+            "reliability_score": 0.3603,
+            "held": false
+          },
+          {
+            "cell": 6,
+            "membrane_flux": 0.6714,
+            "reliability_score": 0.346,
+            "held": false
+          },
+          {
+            "cell": 7,
+            "membrane_flux": 0.6694,
+            "reliability_score": 0.3501,
+            "held": false
+          },
+          {
+            "cell": 8,
+            "membrane_flux": 0.657,
+            "reliability_score": 0.376,
+            "held": false
+          },
+          {
+            "cell": 9,
+            "membrane_flux": 0.6494,
+            "reliability_score": 0.3918,
+            "held": false
+          },
+          {
+            "cell": 10,
+            "membrane_flux": 0.6611,
+            "reliability_score": 0.3674,
+            "held": false
+          },
+          {
+            "cell": 11,
+            "membrane_flux": 0.6641,
+            "reliability_score": 0.3613,
+            "held": false
+          },
+          {
+            "cell": 12,
+            "membrane_flux": 0.6648,
+            "reliability_score": 0.3598,
+            "held": false
+          },
+          {
+            "cell": 13,
+            "membrane_flux": 0.6277,
+            "reliability_score": 0.4371,
+            "held": false
+          },
+          {
+            "cell": 14,
+            "membrane_flux": 0.6619,
+            "reliability_score": 0.3659,
+            "held": false
+          },
+          {
+            "cell": 15,
+            "membrane_flux": 0.6343,
+            "reliability_score": 0.4233,
+            "held": false
+          },
+          {
+            "cell": 16,
+            "membrane_flux": 0.6672,
+            "reliability_score": 0.3547,
+            "held": false
+          },
+          {
+            "cell": 17,
+            "membrane_flux": 0.6631,
+            "reliability_score": 0.3633,
+            "held": false
+          },
+          {
+            "cell": 18,
+            "membrane_flux": 0.6616,
+            "reliability_score": 0.3664,
+            "held": false
+          },
+          {
+            "cell": 19,
+            "membrane_flux": 0.678,
+            "reliability_score": 0.3323,
+            "held": false
+          },
+          {
+            "cell": 20,
+            "membrane_flux": 0.6714,
+            "reliability_score": 0.346,
+            "held": false
+          }
+        ]
+      },
+      "per_bond_S2": [
+        {
+          "bond": [
+            72,
+            73
+          ],
+          "S2": 0.7472
+        },
+        {
+          "bond": [
+            73,
+            74
+          ],
+          "S2": 0.7707
+        },
+        {
+          "bond": [
+            59,
+            75
+          ],
+          "S2": 0.7559
+        },
+        {
+          "bond": [
+            14,
+            15
+          ],
+          "S2": 0.735
+        },
+        {
+          "bond": [
+            39,
+            53
+          ],
+          "S2": 0.7059
+        },
+        {
+          "bond": [
+            138,
+            151
+          ],
+          "S2": 0.7387
+        },
+        {
+          "bond": [
+            42,
+            43
+          ],
+          "S2": 0.7557
+        },
+        {
+          "bond": [
+            134,
+            135
+          ],
+          "S2": 0.7609
+        },
+        {
+          "bond": [
+            77,
+            85
+          ],
+          "S2": 0.75
+        },
+        {
+          "bond": [
+            36,
+            41
+          ],
+          "S2": 0.7077
+        },
+        {
+          "bond": [
+            108,
+            109
+          ],
+          "S2": 0.7165
+        },
+        {
+          "bond": [
+            99,
+            115
+          ],
+          "S2": 0.7538
+        },
+        {
+          "bond": [
+            104,
+            105
+          ],
+          "S2": 0.7734
+        },
+        {
+          "bond": [
+            151,
+            152
+          ],
+          "S2": 0.7477
+        },
+        {
+          "bond": [
+            50,
+            51
+          ],
+          "S2": 0.7647
+        },
+        {
+          "bond": [
+            96,
+            103
+          ],
+          "S2": 0.7467
+        },
+        {
+          "bond": [
+            82,
+            83
+          ],
+          "S2": 0.7485
+        },
+        {
+          "bond": [
+            147,
+            148
+          ],
+          "S2": 0.7161
+        },
+        {
+          "bond": [
+            137,
+            147
+          ],
+          "S2": 0.7553
+        },
+        {
+          "bond": [
+            46,
+            47
+          ],
+          "S2": 0.7198
+        },
+        {
+          "bond": [
+            143,
+            144
+          ],
+          "S2": 0.7446
+        },
+        {
+          "bond": [
+            76,
+            81
+          ],
+          "S2": 0.7275
+        },
+        {
+          "bond": [
+            24,
+            25
+          ],
+          "S2": 0.7514
+        },
+        {
+          "bond": [
+            139,
+            155
+          ],
+          "S2": 0.7406
+        },
+        {
+          "bond": [
+            112,
+            113
+          ],
+          "S2": 0.7606
+        },
+        {
+          "bond": [
+            149,
+            150
+          ],
+          "S2": 0.7227
+        },
+        {
+          "bond": [
+            16,
+            23
+          ],
+          "S2": 0.7293
+        },
+        {
+          "bond": [
+            90,
+            91
+          ],
+          "S2": 0.7327
+        },
+        {
+          "bond": [
+            136,
+            143
+          ],
+          "S2": 0.7733
+        },
+        {
+          "bond": [
+            145,
+            146
+          ],
+          "S2": 0.6903
+        },
+        {
+          "bond": [
+            58,
+            71
+          ],
+          "S2": 0.7347
+        },
+        {
+          "bond": [
+            86,
+            87
+          ],
+          "S2": 0.7458
+        },
+        {
+          "bond": [
+            141,
+            142
+          ],
+          "S2": 0.7501
+        },
+        {
+          "bond": [
+            113,
+            114
+          ],
+          "S2": 0.7677
+        },
+        {
+          "bond": [
+            17,
+            27
+          ],
+          "S2": 0.7274
+        },
+        {
+          "bond": [
+            54,
+            55
+          ],
+          "S2": 0.7387
+        },
+        {
+          "bond": [
+            64,
+            65
+          ],
+          "S2": 0.7408
+        },
+        {
+          "bond": [
+            38,
+            49
+          ],
+          "S2": 0.7441
+        },
+        {
+          "bond": [
+            28,
+            29
+          ],
+          "S2": 0.7283
+        },
+        {
+          "bond": [
+            19,
+            35
+          ],
+          "S2": 0.7582
+        },
+        {
+          "bond": [
+            117,
+            125
+          ],
+          "S2": 0.7215
+        },
+        {
+          "bond": [
+            56,
+            63
+          ],
+          "S2": 0.7612
+        },
+        {
+          "bond": [
+            98,
+            111
+          ],
+          "S2": 0.7377
+        },
+        {
+          "bond": [
+            126,
+            127
+          ],
+          "S2": 0.7534
+        },
+        {
+          "bond": [
+            153,
+            154
+          ],
+          "S2": 0.7502
+        },
+        {
+          "bond": [
+            2,
+            3
+          ],
+          "S2": 0.7237
+        },
+        {
+          "bond": [
+            122,
+            123
+          ],
+          "S2": 0.769
+        },
+        {
+          "bond": [
+            57,
+            67
+          ],
+          "S2": 0.7564
+        },
+        {
+          "bond": [
+            94,
+            95
+          ],
+          "S2": 0.7298
+        },
+        {
+          "bond": [
+            119,
+            133
+          ],
+          "S2": 0.7131
+        },
+        {
+          "bond": [
+            78,
+            89
+          ],
+          "S2": 0.7182
+        },
+        {
+          "bond": [
+            68,
+            69
+          ],
+          "S2": 0.7056
+        },
+        {
+          "bond": [
+            37,
+            45
+          ],
+          "S2": 0.7306
+        },
+        {
+          "bond": [
+            32,
+            33
+          ],
+          "S2": 0.766
+        },
+        {
+          "bond": [
+            79,
+            93
+          ],
+          "S2": 0.7084
+        },
+        {
+          "bond": [
+            18,
+            31
+          ],
+          "S2": 0.7453
+        },
+        {
+          "bond": [
+            10,
+            11
+          ],
+          "S2": 0.7333
+        },
+        {
+          "bond": [
+            97,
+            107
+          ],
+          "S2": 0.7016
+        },
+        {
+          "bond": [
+            6,
+            7
+          ],
+          "S2": 0.729
+        },
+        {
+          "bond": [
+            33,
+            34
+          ],
+          "S2": 0.7736
+        },
+        {
+          "bond": [
+            118,
+            129
+          ],
+          "S2": 0.7547
+        },
+        {
+          "bond": [
+            130,
+            131
+          ],
+          "S2": 0.6699
+        }
+      ],
+      "mean_per_bond_S2": 0.7392,
+      "flux_separation": 0.1174,
+      "on_held_side": true
+    }
+  },
+  "reachable_cells": 21
+}
